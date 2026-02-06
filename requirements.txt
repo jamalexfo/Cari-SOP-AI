@@ -3,3 +3,11 @@ google-genai
 pandas
 openpyxl
 tabulate
+chromadb
+PyPDF2
+python-docx
+google-auth
+google-auth-oauthlib
+google-auth-httplib2
+google-api-python-client
+groq
